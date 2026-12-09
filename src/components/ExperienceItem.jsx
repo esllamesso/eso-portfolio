@@ -12,8 +12,8 @@ function BrandRow({ brands }) {
 
   return (
     <ul className="brand-row" aria-label="Brands">
-      {items.map(({ name, url }) => (
-        <li className="brand-row__logo" key={name}>
+      {items.map(({ name, url, size }) => (
+        <li className="brand-row__logo" key={name} style={size ? { '--logo-size': size } : undefined}>
           <img src={url} alt={`${name} logo`} title={name} loading="lazy" decoding="async" />
         </li>
       ))}
@@ -68,6 +68,13 @@ export default function ExperienceItem({
             </p>
           )}
         </header>
+        {brands.length > 0 && (
+          <p className="timeline__brands">
+            {brands.map(({ name }) => (
+              <span key={name}>{name}</span>
+            ))}
+          </p>
+        )}
         {roles.length > 0 && (
           <ul className="timeline__roles">
             {roles.map((role) => (

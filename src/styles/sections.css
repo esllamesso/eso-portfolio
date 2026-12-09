@@ -732,46 +732,54 @@
   height: 32px;
 }
 
-/* One job across several brands: logos side by side, then the company name */
+/* One job across several brands: logo tiles side by side, then the company name */
 .timeline__identity--brands {
   flex-wrap: wrap;
   row-gap: var(--space-3);
 }
 
 .brand-row {
-  --brand-h: 38px;
-  --brand-gap: var(--space-5);
   display: flex;
   flex-shrink: 0;
   align-items: center;
-  gap: var(--brand-gap);
+  gap: var(--space-2);
 }
 
-/* Original transparent logos: no tile, equal height, natural proportions */
+/* Uniform tiles (same frame as the other company logos), transparent so each logo keeps its own colours */
 .brand-row__logo {
-  position: relative;
-  display: flex;
-  align-items: center;
-  height: var(--brand-h);
-}
-
-/* Subtle separator between logos */
-.brand-row__logo + .brand-row__logo::before {
-  content: '';
-  position: absolute;
-  top: 50%;
-  left: calc(var(--brand-gap) / -2 - 0.5px);
-  width: 1px;
-  height: 22px;
-  background: var(--color-border);
-  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 56px;
+  padding: 12px 10px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
 }
 
 .brand-row__logo img {
-  width: auto;
-  height: 100%;
-  max-width: 104px;
+  width: var(--logo-size, 100%);
+  height: var(--logo-size, 100%);
   object-fit: contain;
+}
+
+/* The three brand names under the heading, in one consistent line */
+.timeline__brands {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) 0;
+  margin-top: var(--space-3);
+  color: var(--color-muted);
+  font-size: var(--text-2xs);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.timeline__brands span + span::before {
+  content: '·';
+  margin: 0 0.6em;
+  color: var(--color-border);
+  font-weight: 700;
 }
 
 .timeline__location {

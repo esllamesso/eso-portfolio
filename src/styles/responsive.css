@@ -223,9 +223,19 @@
     flex: 1 1 100%;
   }
 
-  .brand-row {
-    --brand-h: 32px;
-    --brand-gap: var(--space-4);
+  /* Brand names: one per line instead of a wrapped dotted line */
+  .timeline__brands {
+    flex-direction: column;
+  }
+
+  .timeline__brands span + span::before {
+    content: none;
+  }
+
+  .brand-row__logo {
+    width: 60px;
+    height: 48px;
+    padding: 10px 8px;
   }
 
   .service-card,

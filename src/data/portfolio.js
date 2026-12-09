@@ -297,16 +297,16 @@ export const services = [
 export const experience = [
   {
     // One job across three connected brands. `brands` renders the logo row (in this order)
-    // before the company name; logos live in assets/logos/.
+    // before the company name, and a line with the three brand names; logos live in assets/logos/.
     company: 'MGH · Marketing Growth Hub',
     brands: [
       { name: 'MGH Consultancy', logo: 'mgh-logo.png' },
-      { name: 'NAHJ for Consulting & Training', logo: 'nahj.png' },
-      { name: 'Mindset Growth Hub', logo: 'mindset-growth-hub.png' },
+      { name: 'NAHJ for Consulting & Training', logo: 'nahj-mark.png' },
+      { name: 'Mindset Growth Hub', logo: 'mindset-mark.png', size: '76%' }, // square mark: scaled for optical balance
     ],
     location: null,
     current: true,
-    roles: ['AI Engineering Team Lead'],
+    roles: ['AI Engineering Team Lead', 'Instructor — NAHJ for Consulting & Training'],
     dates: 'Sep 2026 – Present',
     description:
       'Leading AI engineering and technical direction across three connected brands — MGH Consultancy, NAHJ for Consulting & Training and Mindset Growth Hub.',
@@ -319,6 +319,7 @@ export const experience = [
       'Shape UI/UX and digital experiences across desktop and mobile.',
       'Lead AI-powered video and creative production.',
       'Coordinate projects, teams and delivery in close collaboration with cross-functional teams.',
+      'Teach “AI for X” programs as a NAHJ instructor — practical use of AI tools such as Claude and ChatGPT, technical training and mentoring.',
     ],
     technologies: [
       'AI Engineering',
@@ -329,6 +330,7 @@ export const experience = [
       'UI/UX',
       'AI Video Production',
       'Project Leadership',
+      'AI Training',
     ],
   },
   {
