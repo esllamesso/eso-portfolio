@@ -57,7 +57,7 @@
   /* Layout */
   --sidebar-width: 300px;
   --topbar-height: 64px;
-  --content-max: 1080px;
+  --content-max: 1280px;
   --section-pad-y: var(--space-9);
   --section-pad-x: var(--space-8);
 

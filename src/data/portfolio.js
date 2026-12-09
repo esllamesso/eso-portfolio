@@ -209,7 +209,7 @@ export const skillGroups = [
     title: 'AI Solutions & Marketing',
     skills: [
       { name: 'AI Engineering', level: 88 },
-      { name: 'AI Solutions & Business Systems', level: 86 },
+      { name: 'AI Business Solutions', level: 86 },
       { name: 'AI Automation & Workflows', level: 86 },
       { name: 'AI Model Development & Integration', level: 80 },
       { name: 'AI Video Production', level: 84 },
@@ -259,7 +259,7 @@ export const skillGroups = [
 ];
 
 // Short list shown in the sidebar (names must match entries in skillGroups).
-export const sidebarSkills = ['AI Engineering', 'AI Automation & Workflows', 'AI Solutions & Business Systems', 'Flutter'];
+export const sidebarSkills = ['AI Engineering', 'AI Automation & Workflows', 'AI Business Solutions', 'Flutter'];
 
 // Technical tools — sidebar checklist and the "Tools" row in Skills.
 export const extraSkills = ['Android Studio', 'VS Code', 'Figma', 'Canva', 'Excel', 'Postman', 'Google Workspace'];

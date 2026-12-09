@@ -52,7 +52,7 @@ export const SKILL_ICONS = {
 
   // AI Solutions & Marketing
   'AI Engineering': BrainCircuit,
-  'AI Solutions & Business Systems': Blocks,
+  'AI Business Solutions': Blocks,
   'AI Automation & Workflows': Workflow,
   'AI Model Development & Integration': Cpu,
   'AI Video Production': Film,
@@ -79,4 +79,52 @@ export const SKILL_ICONS = {
 
   // Tools
   Excel: FileSpreadsheet,
+};
+
+/*
+ * A colour per line icon, so every skill icon is coloured like the brand icons (Flutter, Dart…).
+ * Mid-tone shades that read on both the light cards and the dark hero.
+ */
+export const SKILL_ICON_COLORS = {
+  // Development
+  'REST APIs': '#0ea5e9',
+  'BLoC / Cubit': '#3b82f6',
+  'Responsive UI': '#14b8a6',
+  'Clean Architecture': '#6366f1',
+  Java: '#e76f00',
+  'Custom Widgets': '#0284c7',
+  MVC: '#8b5cf6',
+  Dio: '#06b6d4',
+  Localization: '#10b981',
+  'Flutter DevTools': '#64748b',
+
+  // AI Solutions & Marketing
+  'AI Engineering': '#7c3aed',
+  'AI Business Solutions': '#2563eb',
+  'AI Automation & Workflows': '#ea580c',
+  'AI Model Development & Integration': '#0891b2',
+  'AI Video Production': '#dc2626',
+  'AI Training & Mentoring': '#16a34a',
+  ChatGPT: '#10a37f',
+  'AI Integration': '#0d9488',
+  'Social Media Content': '#e11d48',
+  'AI for Marketing': '#db2777',
+  'AI-Powered Content Creation': '#9333ea',
+  'Digital Marketing': '#f59e0b',
+  'Marketing Automation': '#d97706',
+  'Prompt Engineering': '#4f46e5',
+  'Prompt Creation': '#0ea5e9',
+  'AI Workflow Design': '#f97316',
+  'AI-Assisted Content Production': '#a855f7',
+
+  // Creative & Design
+  'UI/UX Design': '#a855f7',
+  'Video Creation': '#ef4444',
+  'Video Editing': '#f97316',
+  'Graphic Design': '#ec4899',
+  'Marketing Design': '#f59e0b',
+  'Creative Content': '#8b5cf6',
+
+  // Tools
+  Excel: '#217346',
 };

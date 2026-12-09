@@ -1,9 +1,5 @@
 /* Hero on large desktops: a wider frame and larger type and visual, so the full-height band is filled */
 @media (min-width: 1680px) {
-  .hero .container {
-    max-width: min(1320px, 100%);
-  }
-
   .hero__inner {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
     gap: var(--space-8);
