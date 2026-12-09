@@ -756,9 +756,15 @@ export const videoShowcase = {
     { title: 'NAHJ LMS', meta: 'Learning platform commercial', file: 'nahj-lms.mp4', poster: 'nahj-lms.webp' },
     { title: 'NAHJ Software Development', meta: 'Service commercial', file: 'nahj-software-dev.mp4', poster: 'nahj-software-dev.webp' },
     { title: 'Motion Graphics Reel', meta: 'Motion & 3D', file: 'nahj-motion-reel.mp4', poster: 'nahj-motion-reel.webp' },
+    { title: 'Claude for Business', meta: 'Course promo', file: 'nahj-claude-business.mp4', poster: 'nahj-claude-business.webp' },
     { title: 'AI for Marketing', meta: 'Course promo', file: 'nahj-ai-marketing.mp4', poster: 'nahj-ai-marketing.webp' },
+    { title: 'AI Connectors', meta: 'Claude connectors explainer', file: 'nahj-ai-connectors.mp4', poster: 'nahj-ai-connectors.webp' },
     { title: 'AI for Teachers', meta: 'Course promo', file: 'nahj-ai-teachers.mp4', poster: 'nahj-ai-teachers.webp' },
+    { title: 'Advanced Claude', meta: 'Claude vs the old way', file: 'nahj-claude-vs-old-way.mp4', poster: 'nahj-claude-vs-old-way.webp' },
     { title: 'AI for HR', meta: 'Course promo', file: 'nahj-ai-hr.mp4', poster: 'nahj-ai-hr.webp' },
+    { title: 'AI for CEOs', meta: 'Course promo', file: 'nahj-ai-ceos.mp4', poster: 'nahj-ai-ceos.webp' },
+    { title: 'AI for Sales', meta: 'Course promo', file: 'nahj-ai-sales.mp4', poster: 'nahj-ai-sales.webp' },
+    { title: 'AI for Kids', meta: 'Course promo', file: 'nahj-ai-kids.mp4', poster: 'nahj-ai-kids.webp' },
   ],
 };
 
