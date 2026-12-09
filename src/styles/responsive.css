@@ -1,3 +1,49 @@
+/* Hero on large desktops: a wider frame and larger type and visual, so the full-height band is filled */
+@media (min-width: 1680px) {
+  .hero .container {
+    max-width: min(1320px, 100%);
+  }
+
+  .hero__inner {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+    gap: var(--space-8);
+  }
+
+  .hero__title {
+    font-size: clamp(3.25rem, 1.4rem + 2.9vw, 5rem);
+  }
+
+  .hero__role {
+    font-size: clamp(1.375rem, 0.9rem + 0.6vw, 1.625rem);
+  }
+
+  .hero__summary {
+    max-width: 52ch;
+    font-size: var(--text-lg);
+  }
+
+  .hero__visual {
+    max-width: 760px;
+  }
+
+  .hero__disciplines {
+    margin-top: var(--space-8);
+  }
+
+  /* Pills share the full row */
+  .discipline-strip {
+    width: 100%;
+    gap: var(--space-2);
+  }
+
+  .discipline-pill {
+    flex: 1 1 auto;
+    justify-content: center;
+    padding: 0.6rem 0.75rem;
+    font-size: clamp(0.7rem, 0.45rem + 0.3vw, 0.8125rem);
+  }
+}
+
 /* Hero: two columns only where the laptop visual has room; stacked below */
 @media (max-width: 1199.98px) {
   .hero__inner {
@@ -65,6 +111,10 @@
 
 /* Tablet + mobile — sidebar becomes an off-canvas drawer */
 @media (max-width: 1023.98px) {
+  .section.hero {
+    min-height: calc(100svh - var(--topbar-height));
+  }
+
   :root {
     --sidebar-width: min(320px, 86vw);
     --section-pad-y: var(--space-8);

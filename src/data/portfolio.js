@@ -205,16 +205,30 @@ export const skillGroups = [
   },
   {
     id: 'ai',
-    title: 'AI & Marketing',
+    // AI in general — solutions, automation, models, video and training — with marketing as one use of it
+    title: 'AI Solutions & Marketing',
     skills: [
+      { name: 'AI Engineering', level: 88 },
+      { name: 'AI Solutions & Business Systems', level: 86 },
+      { name: 'AI Automation & Workflows', level: 86 },
+      { name: 'AI Model Development & Integration', level: 80 },
+      { name: 'AI Video Production', level: 84 },
+      { name: 'AI Training & Mentoring', level: 84 },
       { name: 'AI for Marketing', level: 86 },
       { name: 'AI-Powered Content Creation', level: 86 },
-      { name: 'AI Marketing Workflows', level: 82 },
       { name: 'Digital Marketing', level: 80 },
-      { name: 'Social Media Content Creation', level: 80 },
       { name: 'Marketing Automation', level: 72 },
     ],
-    tags: ['Claude', 'Prompt Engineering', 'Prompt Creation', 'AI Workflow Design', 'AI-Assisted Content Production'],
+    tags: [
+      'Claude',
+      'ChatGPT',
+      'Prompt Engineering',
+      'Prompt Creation',
+      'AI Workflow Design',
+      'AI Integration',
+      'Social Media Content',
+      'AI-Assisted Content Production',
+    ],
   },
   {
     id: 'creative',
@@ -245,7 +259,7 @@ export const skillGroups = [
 ];
 
 // Short list shown in the sidebar (names must match entries in skillGroups).
-export const sidebarSkills = ['Flutter', 'Dart', 'Firebase', 'REST APIs'];
+export const sidebarSkills = ['AI Engineering', 'AI Automation & Workflows', 'AI Solutions & Business Systems', 'Flutter'];
 
 // Technical tools — sidebar checklist and the "Tools" row in Skills.
 export const extraSkills = ['Android Studio', 'VS Code', 'Figma', 'Canva', 'Excel', 'Postman', 'Google Workspace'];
@@ -339,7 +353,7 @@ export const experience = [
     logoFit: 'contain',
     location: null,
     current: false,
-    roles: ['Technical & Instructor Flutter'],
+    roles: ['Senior Technical & Instructor Flutter'],
     dates: null,
     description: null,
     responsibilities: [

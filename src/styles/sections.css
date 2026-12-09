@@ -2,11 +2,10 @@
 
 /* Dark, cinematic band: charcoal base, champagne-gold accents, thin flowing lines */
 .section.hero {
-  /* Height follows the content (no full-viewport min-height), so no empty band under the disciplines */
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding-bottom: calc(var(--section-pad-y) * 0.7);
+  min-height: 100vh;
   overflow: hidden;
   border-bottom-color: #1d1d20;
   background:
@@ -1033,6 +1032,35 @@
 
 .projects-latest__grid > li {
   display: flex;
+}
+
+/* An odd last card takes the full row instead of sitting alone in half of it */
+.projects-latest__grid > li:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
+/* Full-row card: screenshot and text side by side, so it is not twice as tall */
+@media (min-width: 768px) {
+  .projects-latest__grid > li:last-child:nth-child(odd) .project-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  }
+
+  .projects-latest__grid > li:last-child:nth-child(odd) .project-card__media {
+    display: flex;
+    align-items: center;
+    border-right: 1px solid var(--color-border);
+    border-bottom: 0;
+    background: #0e0e10;
+  }
+
+  .projects-latest__grid > li:last-child:nth-child(odd) .project-card__media .media {
+    width: 100%;
+  }
+
+  .projects-latest__grid > li:last-child:nth-child(odd) .project-card__body {
+    justify-content: center;
+  }
 }
 
 /* Screenshots sit on dark artwork: a dark frame keeps the edges clean while loading */
