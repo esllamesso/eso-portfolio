@@ -2,10 +2,11 @@
 
 /* Dark, cinematic band: charcoal base, champagne-gold accents, thin flowing lines */
 .section.hero {
+  /* Height follows the content (no full-viewport min-height), so no empty band under the disciplines */
   display: flex;
   flex-direction: column;
   justify-content: center;
-  min-height: 100vh;
+  padding-bottom: calc(var(--section-pad-y) * 0.7);
   overflow: hidden;
   border-bottom-color: #1d1d20;
   background:

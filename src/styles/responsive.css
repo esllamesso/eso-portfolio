@@ -113,10 +113,6 @@
     pointer-events: auto;
   }
 
-  .section.hero {
-    min-height: calc(100svh - var(--topbar-height));
-  }
-
   .teaching__inner {
     grid-template-columns: minmax(0, 1fr);
     gap: var(--space-7);

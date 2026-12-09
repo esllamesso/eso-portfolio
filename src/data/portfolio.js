@@ -78,8 +78,8 @@ export const sections = {
   projects: {
     title: 'Featured Projects',
     description: 'Websites, platforms and business systems from my work at MGH — followed by Flutter apps and AI-powered systems.',
-    latestTitle: 'Latest Work — MGH, NAHJ, Mindset & Safqqa',
-    latestNote: 'Delivered with the MGH team while leading AI engineering — team efforts, not solo work.',
+    latestTitle: 'Latest Work — Websites, Stores & Business Systems',
+    latestNote: 'MGH, NAHJ and Mindset projects were delivered with the MGH team while leading AI engineering — team efforts, not solo work.',
     showcaseTitle: 'Flutter & AI Applications',
     moreTitle: 'More Projects',
   },
@@ -300,7 +300,7 @@ export const experience = [
     // before the company name, and a line with the three brand names; logos live in assets/logos/.
     company: 'MGH · Marketing Growth Hub',
     brands: [
-      { name: 'MGH Consultancy', logo: 'mgh-logo.png' },
+      { name: 'MGH', logo: 'mgh-logo.png' },
       { name: 'NAHJ for Consulting & Training', logo: 'nahj-mark.png' },
       { name: 'Mindset Growth Hub', logo: 'mindset-mark.png', size: '76%' }, // square mark: scaled for optical balance
     ],
@@ -339,23 +339,37 @@ export const experience = [
     logoFit: 'contain',
     location: null,
     current: false,
-    roles: ['Technical & Instructor Flutter', 'Technical Mentor — DEPI Rounds 3 & 4'],
+    roles: ['Technical & Instructor Flutter'],
     dates: null,
     description: null,
     responsibilities: [
       'Built and maintained mobile applications using Flutter, Firebase, Supabase, REST APIs and local databases.',
       'Provided technical evaluation and architectural guidance for real-world software systems.',
-      'Mentored Flutter students during DEPI Rounds 3 & 4.',
-      'Reviewed student assignments and codebases.',
-      'Identified architectural and technical issues.',
       'Delivered Flutter training sessions.',
       'Guided students through real-world Flutter and Firebase applications.',
-      'Provided feedback on code quality, architecture, maintainability and performance.',
       'Helped students implement state management, API integration, local storage, Firebase, responsive UI and clean architecture.',
       'Debugged complex issues and optimized application performance and UX.',
       'Worked with production-ready Flutter applications.',
     ],
     technologies: ['Flutter', 'Firebase', 'Supabase', 'REST APIs', 'Local Databases'],
+  },
+  {
+    // Same company, separate card for the DEPI mentoring role
+    company: 'AMIT Learning',
+    logo: 'amit.svg',
+    logoFit: 'contain',
+    location: null,
+    current: false,
+    roles: ['Technical Mentor — DEPI Rounds 3 & 4'],
+    dates: null,
+    description: null,
+    responsibilities: [
+      'Mentored Flutter students during DEPI Rounds 3 & 4.',
+      'Reviewed student assignments and codebases.',
+      'Identified architectural and technical issues.',
+      'Provided feedback on code quality, architecture, maintainability and performance.',
+    ],
+    technologies: ['Flutter', 'Code Review', 'Mentoring'],
   },
   {
     company: 'Freelance',
@@ -476,6 +490,30 @@ export const projects = [
     tags: ['E-commerce', 'Shopify', 'English & Arabic', 'Light & Dark Mode'],
     image: 'safqqa.webp',
     links: { live: 'https://safqqa.myshopify.com', liveLabel: 'Visit Store' },
+  },
+  {
+    title: 'FAJR',
+    group: 'latest',
+    category: 'E-commerce',
+    context: 'FAJR',
+    year: '2026',
+    description:
+      'An Arabic e-commerce store for hoodies and t-shirts — collections and filters, print-your-own-design orders and WhatsApp ordering, on desktop and mobile.',
+    tags: ['E-commerce', 'Arabic (RTL)', 'Custom Print Orders', 'Responsive'],
+    image: 'fajr.webp',
+    links: { live: 'https://fagr.shop/', liveLabel: 'Visit Store' },
+  },
+  {
+    title: 'Mc Organic',
+    group: 'latest',
+    category: 'E-commerce',
+    context: 'Mc Organic',
+    year: '2026',
+    description:
+      'An e-commerce store for Egyptian-made hair and skin care — product bundles, category filters, English and Arabic, light and dark mode and cash on delivery.',
+    tags: ['E-commerce', 'English & Arabic', 'Light & Dark Mode', 'Product Bundles'],
+    image: 'mc-organic.webp',
+    links: {}, // no public link
   },
 
   // Showcase projects with real screenshots (assets/projects/). No public links.
