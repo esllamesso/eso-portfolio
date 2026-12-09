@@ -360,4 +360,10 @@
     overflow: hidden;
     text-overflow: ellipsis;
   }
+
+  .hero-card--7 {
+    grid-column: 1 / -1;
+    width: auto;
+    margin-inline: 0;
+  }
 }

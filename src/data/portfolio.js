@@ -48,6 +48,7 @@ export const hero = {
     { label: 'Video Production', icon: 'video' },
     { label: 'Automation', icon: 'automation' },
     { label: 'AI Models', icon: 'models' },
+    { label: 'Flutter Developer & Instructor', icon: 'flutter' },
   ],
   disciplinesTitle: 'My Disciplines',
   disciplines: [

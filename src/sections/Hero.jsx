@@ -1,10 +1,21 @@
 import { ArrowRight, BrainCircuit, Clapperboard, Cpu, LayoutTemplate, Send, ShoppingBag, UsersRound, Workflow } from 'lucide-react';
+import { siFlutter } from 'simple-icons';
 import { hero } from '../data/portfolio.js';
 import Button from '../components/Button.jsx';
 import HeroLaptop from '../components/HeroLaptop.jsx';
 
 // Icons for hero.services and hero.disciplines (keys are set in portfolio.js).
+// Flutter's mark, drawn in the card's gold like the Lucide icons beside it.
+function FlutterIcon({ size = 16, ...props }) {
+  return (
+    <svg viewBox="0 0 24 24" width={size} height={size} fill="currentColor" {...props}>
+      <path d={siFlutter.path} />
+    </svg>
+  );
+}
+
 const ICONS = {
+  flutter: FlutterIcon,
   ai: BrainCircuit,
   lead: UsersRound,
   commerce: ShoppingBag,

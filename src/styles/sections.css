@@ -201,6 +201,8 @@
 .hero-card--4 { top: 34%; right: -6%; animation-delay: -3.6s; }
 .hero-card--5 { bottom: 6%; left: 0; animation-delay: -4.8s; }
 .hero-card--6 { bottom: 11%; right: -2%; animation-delay: -6s; }
+/* Centred under the platform */
+.hero-card--7 { bottom: -7%; left: 0; right: 0; width: max-content; margin-inline: auto; animation-delay: -3s; }
 
 @keyframes hero-float {
   0%,
@@ -224,8 +226,30 @@
   align-items: flex-start;
   gap: var(--space-3);
   margin-top: var(--space-7);
-  padding-top: var(--space-5);
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: var(--space-6);
+}
+
+/* Wavy divider above the strip: a gold wave fading out at both ends, drifting slowly */
+.hero__disciplines::before {
+  content: '';
+  position: absolute;
+  top: -7px;
+  left: 0;
+  right: 0;
+  height: 14px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='14' viewBox='0 0 160 14'%3E%3Cpath d='M0 7 C20 0 60 0 80 7 S140 14 160 7' fill='none' stroke='%23d4b37a' stroke-width='1.2'/%3E%3C/svg%3E")
+    repeat-x 0 0 / 160px 14px;
+  opacity: 0.55;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 18%, #000 82%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 18%, #000 82%, transparent);
+  animation: hero-wave-drift 14s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes hero-wave-drift {
+  to {
+    background-position: 160px 0;
+  }
 }
 
 .hero__disciplines-title {
@@ -272,6 +296,7 @@
 
 @media (prefers-reduced-motion: reduce) {
   .hero-card,
+  .hero__disciplines::before,
   .hero-laptop__core,
   .hero-laptop__wave {
     animation: none;
