@@ -745,6 +745,23 @@ export const creativeWork = [
   },
 ];
 
+/*
+ * Video carousel under the creative areas. Files live in assets/videos/ (540×960 MP4 + WebP poster),
+ * picked from the NAHJ commercials and reels.
+ */
+export const videoShowcase = {
+  title: 'Video Work — NAHJ',
+  note: 'AI-powered commercials and course reels produced for NAHJ.',
+  items: [
+    { title: 'NAHJ LMS', meta: 'Learning platform commercial', file: 'nahj-lms.mp4', poster: 'nahj-lms.webp' },
+    { title: 'NAHJ Software Development', meta: 'Service commercial', file: 'nahj-software-dev.mp4', poster: 'nahj-software-dev.webp' },
+    { title: 'Motion Graphics Reel', meta: 'Motion & 3D', file: 'nahj-motion-reel.mp4', poster: 'nahj-motion-reel.webp' },
+    { title: 'AI for Marketing', meta: 'Course promo', file: 'nahj-ai-marketing.mp4', poster: 'nahj-ai-marketing.webp' },
+    { title: 'AI for Teachers', meta: 'Course promo', file: 'nahj-ai-teachers.mp4', poster: 'nahj-ai-teachers.webp' },
+    { title: 'AI for HR', meta: 'Course promo', file: 'nahj-ai-hr.mp4', poster: 'nahj-ai-hr.webp' },
+  ],
+};
+
 export const achievements = [
   {
     title: '3rd Place Winner',

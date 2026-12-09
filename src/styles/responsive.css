@@ -40,6 +40,25 @@
   }
 }
 
+/* Video carousel: fewer videos per row as the screen narrows (a peek of the next one on phones) */
+@media (max-width: 1279.98px) {
+  .video-track {
+    --video-cols: 3;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .video-track {
+    --video-cols: 2.3;
+  }
+}
+
+@media (max-width: 479.98px) {
+  .video-track {
+    --video-cols: 1.6;
+  }
+}
+
 /* Hero: two columns only where the laptop visual has room; stacked below */
 @media (max-width: 1199.98px) {
   .hero__inner {
