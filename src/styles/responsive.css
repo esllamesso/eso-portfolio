@@ -1,13 +1,24 @@
+/* Hero: two columns only where the laptop visual has room; stacked below */
+@media (max-width: 1199.98px) {
+  .hero__inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-6);
+  }
+
+  .hero__content {
+    max-width: 640px;
+  }
+
+  .hero__visual {
+    max-width: 580px;
+  }
+}
+
 /* Laptop — slightly narrower sidebar and gutters */
 @media (max-width: 1279.98px) {
   :root {
     --sidebar-width: 280px;
     --section-pad-x: var(--space-7);
-  }
-
-  .hero__inner {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 0.8fr);
-    gap: var(--space-7);
   }
 
   .services-grid {
@@ -102,12 +113,8 @@
     pointer-events: auto;
   }
 
-  .hero {
+  .section.hero {
     min-height: calc(100svh - var(--topbar-height));
-  }
-
-  .hero__scroll {
-    display: none;
   }
 
   .teaching__inner {
@@ -122,7 +129,6 @@
 
 /* Large phones / small tablets — stack two-column layouts */
 @media (max-width: 767.98px) {
-  .hero__inner,
   .about__inner {
     grid-template-columns: minmax(0, 1fr);
     gap: var(--space-7);
@@ -150,6 +156,7 @@
 
   .skills-grid,
   .projects-grid,
+  .projects-latest__grid,
   .creative-areas,
   .project-card--large {
     grid-template-columns: minmax(0, 1fr);
@@ -216,7 +223,11 @@
     flex: 1 1 100%;
   }
 
-  .hero__panel,
+  .brand-row {
+    --brand-h: 32px;
+    --brand-gap: var(--space-4);
+  }
+
   .service-card,
   .timeline__card,
   .skill-card,
@@ -254,5 +265,28 @@
   .footer__inner {
     flex-direction: column;
     align-items: flex-start;
+  }
+}
+
+/* Phones — service cards leave the laptop and line up in a compact grid below it */
+@media (max-width: 599.98px) {
+  .hero__cards {
+    position: static;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-2);
+    margin-top: var(--space-3);
+  }
+
+  .hero-card {
+    position: static;
+    min-width: 0;
+    font-size: var(--text-xs);
+    animation: none;
+  }
+
+  .hero-card__label {
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 }

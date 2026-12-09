@@ -4,9 +4,12 @@ import ProjectCard from '../components/ProjectCard.jsx';
 import SectionTitle from '../components/SectionTitle.jsx';
 
 const featured = projects.filter((project) => project.featured !== false);
+// Latest work (websites and systems) comes first, as landscape cards.
+const latest = featured.filter((project) => project.group === 'latest');
+const others = featured.filter((project) => project.group !== 'latest');
 // Projects with a screenshot form the showcase; the rest are listed as compact cards.
-const showcase = featured.filter((project) => project.image);
-const more = featured.filter((project) => !project.image);
+const showcase = others.filter((project) => project.image);
+const more = others.filter((project) => !project.image);
 const highlight = showcase.find((project) => project.highlight);
 // Landscape screenshots get a full-width card after the grid so they aren't cropped.
 const wide = showcase.filter((project) => project.layout === 'wide' && project !== highlight);
@@ -23,6 +26,24 @@ export default function Projects() {
           id="projects-title"
           align="split"
         />
+
+        {latest.length > 0 && (
+          <div className="projects-latest">
+            <h3 className="projects-more__title reveal">{sections.projects.latestTitle}</h3>
+            {sections.projects.latestNote && <p className="projects-latest__note reveal">{sections.projects.latestNote}</p>}
+            <ul className="projects-latest__grid">
+              {latest.map((project) => (
+                <li className="reveal" key={project.title}>
+                  <ProjectCard project={project} web />
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        {latest.length > 0 && showcase.length > 0 && (
+          <h3 className="projects-more__title projects-showcase__title reveal">{sections.projects.showcaseTitle}</h3>
+        )}
 
         {highlight && (
           <div className="reveal">

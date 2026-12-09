@@ -9,23 +9,30 @@ const external = { target: '_blank', rel: 'noopener noreferrer' };
  * Without an image the card is text-only (no empty frame).
  * Grid screenshots are portrait (3:4 app posters), so the grid media area is portrait too.
  */
-export default function ProjectCard({ project, large = false, wide = false }) {
+export default function ProjectCard({ project, large = false, wide = false, web = false }) {
   const { title, category, context, year, description, role, image, links = {} } = project;
   const tags = project.tags ?? project.technologies ?? [];
   const meta = [context, year, role].filter(Boolean);
   const hasLinks = links.live || links.code;
-  const variant = large
-    ? `project-card--large ${wide ? 'project-card--wide' : ''}`
-    : image
-      ? ''
-      : 'project-card--text';
+  const liveLabel = links.liveLabel ?? 'Live Demo';
+  const variant = web
+    ? 'project-card--web'
+    : large
+      ? `project-card--large ${wide ? 'project-card--wide' : ''}`
+      : image
+        ? ''
+        : 'project-card--text';
 
   return (
     <article className={`project-card ${variant}`}>
       {image && (
         <div className="project-card__media">
           {/* The featured card shows the complete artwork at its natural aspect ratio */}
-          <Media path={`projects/${image}`} alt={`${title} — app screenshot`} ratio={large ? null : '4 / 5'} />
+          <Media
+            path={`projects/${image}`}
+            alt={`${title} — ${web ? 'website screenshot' : 'app screenshot'}`}
+            ratio={web ? '16 / 10' : large ? null : '4 / 5'}
+          />
         </div>
       )}
 
@@ -58,7 +65,7 @@ export default function ProjectCard({ project, large = false, wide = false }) {
               <>
                 {links.live && (
                   <Button href={links.live} icon={ArrowUpRight} size="sm" {...external}>
-                    Live Demo
+                    {liveLabel}
                   </Button>
                 )}
                 {links.code && (
@@ -71,7 +78,7 @@ export default function ProjectCard({ project, large = false, wide = false }) {
               <>
                 {links.live && (
                   <a href={links.live} className="text-link" {...external}>
-                    Live Demo <ArrowUpRight size={15} strokeWidth={1.75} aria-hidden="true" />
+                    {liveLabel} <ArrowUpRight size={15} strokeWidth={1.75} aria-hidden="true" />
                   </a>
                 )}
                 {links.code && (

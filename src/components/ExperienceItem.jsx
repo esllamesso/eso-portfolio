@@ -3,8 +3,27 @@ import { assetUrl } from '../lib/assets.js';
 import DevNote from './DevNote.jsx';
 
 // One timeline entry. Every field except `company` is optional and hidden when empty.
+// Logo row for one job spanning several brands: original logos, equal height, natural proportions.
+function BrandRow({ brands }) {
+  const items = brands
+    .map((brand) => ({ ...brand, url: assetUrl(`logos/${brand.logo}`) }))
+    .filter((brand) => brand.url);
+  if (items.length === 0) return null;
+
+  return (
+    <ul className="brand-row" aria-label="Brands">
+      {items.map(({ name, url }) => (
+        <li className="brand-row__logo" key={name}>
+          <img src={url} alt={`${name} logo`} title={name} loading="lazy" decoding="async" />
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 export default function ExperienceItem({
   company,
+  brands = [],
   logo,
   logoFit = 'contain',
   logoZoom = 1,
@@ -33,7 +52,8 @@ export default function ExperienceItem({
 
       <article className="timeline__card">
         <header className="timeline__head">
-          <div className="timeline__identity">
+          <div className={`timeline__identity ${brands.length > 0 ? 'timeline__identity--brands' : ''}`}>
+            {brands.length > 0 && <BrandRow brands={brands} />}
             {logoUrl && (
               <span className={`company-logo company-logo--${logoFit}`} style={{ '--logo-zoom': logoZoom }}>
                 <img src={logoUrl} alt={`${company} logo`} loading="lazy" decoding="async" />

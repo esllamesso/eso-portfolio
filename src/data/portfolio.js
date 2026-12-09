@@ -12,7 +12,7 @@ export const profile = {
   name: 'Islam Mohamed Hassan',
   shortName: 'Islam Mohamed',
   greeting: "Hello, I'm Islam Mohamed",
-  primaryRole: 'Flutter Developer / AI & Digital Marketing Specialist',
+  primaryRole: 'AI Engineering Team Lead', // sidebar, mobile top bar
   roles: [
     'Flutter Developer',
     'AI for Marketing',
@@ -27,10 +27,37 @@ export const profile = {
   heroPhoto: null, // assets/images/ — set to replace the Hero "Disciplines" panel with a photo
 };
 
-// Hero call-to-action buttons.
+/*
+ * Hero
+ * name.accent is drawn in the champagne-gold accent colour.
+ * services: the floating cards around the laptop. disciplines: the strip under the Hero.
+ * `icon` selects an icon defined in sections/Hero.jsx.
+ */
 export const hero = {
-  primaryCta: { label: 'Hire Me', href: 'https://wa.me/201210204180' },
+  eyebrow: 'AI Engineering Team Lead · MGH',
+  name: { lead: 'Islam Mohamed', accent: 'Hassan' },
+  title: 'AI Engineering Team Lead',
+  summary:
+    'I lead AI engineering and build digital products, automation systems and business solutions across MGH Consultancy, Mindset Growth Hub and NAHJ for Consulting & Training.',
+  primaryCta: { label: 'Get in Touch', href: '#contact' },
   secondaryCta: { label: 'View My Work', href: '#projects' },
+  services: [
+    { label: 'AI Engineering', icon: 'ai' },
+    { label: 'E-commerce', icon: 'commerce' },
+    { label: 'UI/UX Design', icon: 'design' },
+    { label: 'Video Production', icon: 'video' },
+    { label: 'Automation', icon: 'automation' },
+    { label: 'AI Models', icon: 'models' },
+  ],
+  disciplinesTitle: 'My Disciplines',
+  disciplines: [
+    { label: 'AI Engineering Team Lead', icon: 'lead' },
+    { label: 'E-commerce Development', icon: 'commerce' },
+    { label: 'AI Automation Workflows', icon: 'automation' },
+    { label: 'UI/UX Design', icon: 'design' },
+    { label: 'AI Video Production', icon: 'video' },
+    { label: 'AI Model Development', icon: 'models' },
+  ],
 };
 
 // Section headings and intros (shown under each section title).
@@ -42,7 +69,7 @@ export const sections = {
   },
   experience: {
     title: 'Experience',
-    description: 'Marketing with AI on one side, Flutter engineering and teaching on the other.',
+    description: 'Leading AI engineering today — built on Flutter engineering, teaching and AI-powered marketing.',
   },
   skills: {
     title: 'Skills & Expertise',
@@ -50,7 +77,10 @@ export const sections = {
   },
   projects: {
     title: 'Featured Projects',
-    description: 'Flutter applications — from polished product showcases to AI-powered systems.',
+    description: 'Websites, platforms and business systems from my work at MGH — followed by Flutter apps and AI-powered systems.',
+    latestTitle: 'Latest Work — MGH, NAHJ, Mindset & Safqqa',
+    latestNote: 'Delivered with the MGH team while leading AI engineering — team efforts, not solo work.',
+    showcaseTitle: 'Flutter & AI Applications',
     moreTitle: 'More Projects',
   },
   creative: {
@@ -85,7 +115,7 @@ export const about = {
     {
       id: 'teaching',
       title: 'Teaching & Mentoring',
-      text: 'Flutter instructor at AMIT Learning and technical mentor for DEPI Round 3 — code reviews, architecture guidance and debugging support.',
+      text: 'Flutter instructor at AMIT Learning and technical mentor for DEPI Rounds 3 & 4 — code reviews, architecture guidance and debugging support.',
     },
     {
       id: 'content',
@@ -266,23 +296,40 @@ export const services = [
  */
 export const experience = [
   {
-    company: 'MGH Consultancy',
-    logo: 'mgh.jpg',
-    logoFit: 'cover',
-    logoZoom: 1.6,
+    // One job across three connected brands. `brands` renders the logo row (in this order)
+    // before the company name; logos live in assets/logos/.
+    company: 'MGH · Marketing Growth Hub',
+    brands: [
+      { name: 'MGH Consultancy', logo: 'mgh-logo.png' },
+      { name: 'NAHJ for Consulting & Training', logo: 'nahj.png' },
+      { name: 'Mindset Growth Hub', logo: 'mindset-growth-hub.png' },
+    ],
     location: null,
     current: true,
-    roles: ['AI & Digital Marketing Specialist / Consultant'],
-    dates: null,
-    description: null,
+    roles: ['AI Engineering Team Lead'],
+    dates: 'Sep 2026 – Present',
+    description:
+      'Leading AI engineering and technical direction across three connected brands — MGH Consultancy, NAHJ for Consulting & Training and Mindset Growth Hub.',
     responsibilities: [
-      'Market and promote educational and professional programs using AI-powered tools and workflows.',
-      'Create marketing videos, promotional content and visual designs for digital campaigns.',
-      'Develop video concepts, scripts, prompts and creative assets for social media and online campaigns.',
-      'Support engaging digital campaigns for courses, programs and educational products.',
-      'Combine AI, content creation, design and digital marketing to streamline marketing production.',
+      'Lead AI engineering initiatives and set the technical direction across the three brands.',
+      'Build AI-powered products, digital platforms and business systems, such as the MGH Sales CRM and the NAHJ Skill Atlas.',
+      'Develop AI automation and workflows that connect AI capabilities with business needs.',
+      'Deliver e-commerce and website projects, from the company websites to Safqqa’s new online store.',
+      'Develop AI models and integrate them into products and workflows.',
+      'Shape UI/UX and digital experiences across desktop and mobile.',
+      'Lead AI-powered video and creative production.',
+      'Coordinate projects, teams and delivery in close collaboration with cross-functional teams.',
     ],
-    technologies: ['AI-Powered Workflows', 'Video Creation', 'Visual Design', 'Digital Marketing'],
+    technologies: [
+      'AI Engineering',
+      'AI Automation',
+      'AI Models',
+      'E-commerce',
+      'Web Development',
+      'UI/UX',
+      'AI Video Production',
+      'Project Leadership',
+    ],
   },
   {
     company: 'AMIT Learning',
@@ -290,13 +337,13 @@ export const experience = [
     logoFit: 'contain',
     location: null,
     current: false,
-    roles: ['Technical & Instructor Flutter', 'Technical Mentor — DEPI Round 3'],
+    roles: ['Technical & Instructor Flutter', 'Technical Mentor — DEPI Rounds 3 & 4'],
     dates: null,
     description: null,
     responsibilities: [
       'Built and maintained mobile applications using Flutter, Firebase, Supabase, REST APIs and local databases.',
       'Provided technical evaluation and architectural guidance for real-world software systems.',
-      'Mentored Flutter students during DEPI Round 3.',
+      'Mentored Flutter students during DEPI Rounds 3 & 4.',
       'Reviewed student assignments and codebases.',
       'Identified architectural and technical issues.',
       'Delivered Flutter training sessions.',
@@ -334,6 +381,101 @@ export const experience = [
  * featured: false = not shown.
  */
 export const projects = [
+  /*
+   * Latest work at MGH (source: "Beyond the First Quarter" review, Q1 at MGH).
+   * group: 'latest' = shown first, as landscape website cards. Screenshots are taken from that review.
+   */
+  {
+    title: 'MGH Website',
+    group: 'latest',
+    category: 'Corporate Website',
+    context: 'MGH',
+    year: '2026',
+    role: 'Built with the MGH team',
+    description:
+      'The corporate website of MGH · Marketing Growth Hub, presenting its digital solutions — technology, AI, engineering and business systems.',
+    tags: ['Web Development', 'Corporate Website', 'Digital Solutions', 'UI/UX'],
+    image: 'mgh-website.webp',
+    links: { live: 'https://mgh-ae.com', liveLabel: 'Visit Website' },
+  },
+  {
+    title: 'MGH Studio Website',
+    group: 'latest',
+    category: 'Creative Studio',
+    context: 'MGH Studio',
+    year: '2026',
+    role: 'Built with the MGH team',
+    description: 'A creative studio and digital portfolio website for MGH Studio’s creative production work.',
+    tags: ['Web Development', 'Digital Portfolio', 'Creative Production', 'Arabic & English'],
+    image: 'mgh-studio.webp',
+    links: { live: 'https://studio.mgh-ae.com', liveLabel: 'Visit Website' },
+  },
+  {
+    title: 'NAHJ Qatar Website',
+    group: 'latest',
+    category: 'Consulting & Training',
+    context: 'NAHJ',
+    year: '2026',
+    role: 'Built with the MGH team',
+    description:
+      'A digital training ecosystem for NAHJ for Consulting & Training in Qatar — leadership programmes, institutional development and AI, on desktop and mobile.',
+    tags: ['Web Development', 'Training Platform', 'Arabic & English', 'Desktop & Mobile'],
+    image: 'nahj-qatar.webp',
+    links: { live: 'https://nahjqatar.com', liveLabel: 'Visit Website' },
+  },
+  {
+    title: 'Mindset Growth Hub Website',
+    group: 'latest',
+    category: 'Learning Platform',
+    context: 'Mindset Growth Hub',
+    year: '2026',
+    role: 'Built with the MGH team',
+    description:
+      'A digital learning and training platform with practical courses in sales, business, finance, HR, education and AI.',
+    tags: ['Web Development', 'Online Courses', 'Arabic & English', 'Desktop & Mobile'],
+    image: 'mindset-growth-hub.webp',
+    links: { live: 'https://mgrowthhub.com', liveLabel: 'Visit Website' },
+  },
+  {
+    title: 'NAHJ Skill Atlas',
+    group: 'latest',
+    category: 'AI Knowledge Library',
+    context: 'NAHJ',
+    year: '2026',
+    role: 'Built with the MGH team',
+    description:
+      'An AI skills and knowledge library — curated skills, ready-made prompts and practical add-ons for getting work done.',
+    tags: ['AI Skills', 'Ready-made Prompts', 'Add-ons & Tools', 'Knowledge Library'],
+    image: 'nahj-skill-atlas.webp',
+    links: { live: 'https://nahjqatar.com/skillatlas', liveLabel: 'Visit Skill Atlas' },
+  },
+  {
+    title: 'MGH Sales CRM',
+    group: 'latest',
+    category: 'Business System',
+    context: 'MGH',
+    year: '2026',
+    role: 'Built with the MGH team',
+    description:
+      'A sales CRM that turns sales operations into one system — sales management, lead tracking, sales-team follow-up, centralized operations and business visibility.',
+    tags: ['Sales Management', 'Lead Tracking', 'Team Follow-up', 'Business Visibility'],
+    image: 'mgh-sales-crm.webp', // real interface, figures redacted
+    links: {}, // internal system — no public link
+  },
+  {
+    title: 'Safqqa',
+    group: 'latest',
+    category: 'E-commerce',
+    context: 'Safqqa',
+    year: '2026',
+    role: 'Worked on the new website',
+    description:
+      'Safqqa’s new e-commerce website — English and Arabic, category browsing, light and dark mode, on desktop and mobile.',
+    tags: ['E-commerce', 'Shopify', 'English & Arabic', 'Light & Dark Mode'],
+    image: 'safqqa.webp',
+    links: { live: 'https://safqqa.myshopify.com', liveLabel: 'Visit Store' },
+  },
+
   // Showcase projects with real screenshots (assets/projects/). No public links.
   {
     title: "IS' Feeds",
@@ -566,11 +708,11 @@ export const achievements = [
 
 export const teaching = {
   intro:
-    'As a Flutter Instructor at AMIT Learning and a Technical Mentor for DEPI Round 3, I deliver training sessions, review students’ code and guide them through building real-world applications with Flutter and Firebase.',
+    'As a Flutter Instructor at AMIT Learning and a Technical Mentor for DEPI Rounds 3 & 4, I deliver training sessions, review students’ code and guide them through building real-world applications with Flutter and Firebase.',
   // Values taken directly from the CV.
   highlights: [
     { value: '3', label: 'Real-world systems given architectural guidance' },
-    { value: 'DEPI', label: 'Round 3 technical mentor' },
+    { value: 'DEPI', label: 'Rounds 3 & 4 technical mentor' },
   ],
   focusAreas: [
     {
@@ -580,7 +722,7 @@ export const teaching = {
     },
     {
       id: 'mentoring',
-      title: 'Technical mentoring — DEPI Round 3',
+      title: 'Technical mentoring — DEPI Rounds 3 & 4',
       text: 'Supporting Flutter students and resolving complex technical challenges.',
     },
     {
@@ -619,5 +761,5 @@ export const contact = {
 };
 
 export const footer = {
-  tagline: 'Flutter Developer / AI & Digital Marketing Specialist',
+  tagline: 'AI Engineering Team Lead',
 };

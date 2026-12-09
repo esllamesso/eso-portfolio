@@ -16,7 +16,7 @@ export default function Experience() {
         />
         <ol className="timeline reveal">
           {experience.map((item) => (
-            <ExperienceItem key={`${item.company}-${item.dates}`} {...item} />
+            <ExperienceItem key={`${item.company}-${item.roles?.[0]}`} {...item} />
           ))}
         </ol>
       </div>
