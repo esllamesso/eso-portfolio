@@ -156,7 +156,7 @@ export default function VideoCarousel({ title, note, items }) {
     >
       <div className="video-showcase__head">
         <div>
-          <h3 className="video-showcase__title">{title}</h3>
+          <h3 className="projects-more__title video-showcase__title">{title}</h3>
           {note && <p className="video-showcase__note">{note}</p>}
         </div>
         {stops.length > 1 && (

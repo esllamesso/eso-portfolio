@@ -1717,7 +1717,7 @@ a.contact-method:hover .contact-method__arrow {
   outline-color: var(--color-on-dark);
 }
 
-/* ---------- Video carousel (Creative Work) ---------- */
+/* ---------- Video carousel (Projects, between websites and apps) ---------- */
 
 .video-showcase {
   margin-top: var(--space-8);
@@ -1732,9 +1732,7 @@ a.contact-method:hover .contact-method__arrow {
 }
 
 .video-showcase__title {
-  font-size: var(--text-lg);
-  font-weight: 600;
-  letter-spacing: -0.01em;
+  margin-bottom: 0;
 }
 
 .video-showcase__note {
@@ -1869,4 +1867,100 @@ a.contact-method:hover .contact-method__arrow {
 .video-dots button.is-active {
   width: 24px;
   background: var(--color-primary);
+}
+
+/* ---------- Collapsible project groups: a row and a half, fading under a gradient ---------- */
+
+.collapsible {
+  position: relative;
+}
+
+.collapsible__content {
+  position: relative;
+  overflow: hidden;
+  transition: max-height 600ms var(--ease);
+}
+
+/* Lets card shadows and hover lift show once the block is open */
+.collapsible:not(.is-collapsed) .collapsible__content {
+  overflow: visible;
+}
+
+.collapsible.is-collapsed .collapsible__content::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0;
+  height: min(70%, 360px);
+  background: linear-gradient(to bottom, transparent, var(--fade-color, #ffffff) 88%);
+  pointer-events: none;
+}
+
+.collapsible__toggle {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--space-5);
+}
+
+/* Collapsed: the button sits in the middle of the fade */
+.collapsible.is-collapsed .collapsible__toggle {
+  position: absolute;
+  inset: auto 0 var(--space-6);
+  z-index: 1;
+  margin-top: 0;
+}
+
+.collapsible__button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 0.75rem 1.25rem;
+  border: 1px solid var(--color-primary);
+  border-radius: 999px;
+  background: var(--color-primary);
+  color: #ffffff;
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: var(--tracking-wide);
+  text-transform: uppercase;
+  cursor: pointer;
+  box-shadow: 0 12px 30px -12px rgba(0, 0, 0, 0.45);
+  transition:
+    transform var(--duration) var(--ease),
+    background-color var(--duration) var(--ease);
+}
+
+.collapsible__button:hover {
+  transform: translateY(-2px);
+}
+
+.collapsible.is-collapsed .collapsible__button svg {
+  animation: collapsible-nudge 1.8s var(--ease) infinite;
+}
+
+/* Open: a quieter outline button under the content */
+.collapsible:not(.is-collapsed) .collapsible__button {
+  border-color: var(--color-border);
+  background: var(--color-background);
+  color: var(--color-text);
+  box-shadow: none;
+}
+
+@keyframes collapsible-nudge {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(3px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .collapsible__content {
+    transition: none;
+  }
+
+  .collapsible.is-collapsed .collapsible__button svg {
+    animation: none;
+  }
 }

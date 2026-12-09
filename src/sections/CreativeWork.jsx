@@ -1,10 +1,9 @@
 import { useRef, useState } from 'react';
 import { Check, Clapperboard, Layers, PenTool, Play, Sparkles } from 'lucide-react';
-import { creativeWork, sections, videoShowcase } from '../data/portfolio.js';
+import { creativeWork, sections } from '../data/portfolio.js';
 import { sectionEyebrow } from '../data/navigation.js';
 import Media from '../components/Media.jsx';
 import SectionTitle from '../components/SectionTitle.jsx';
-import VideoCarousel from '../components/VideoCarousel.jsx';
 
 const AREA_ICONS = {
   design: PenTool,
@@ -135,7 +134,6 @@ export default function CreativeWork() {
           align="split"
         />
         {categories.length > 0 ? <Gallery /> : <CreativeAreas />}
-        {videoShowcase.items.length > 0 && <VideoCarousel {...videoShowcase} />}
       </div>
     </section>
   );
